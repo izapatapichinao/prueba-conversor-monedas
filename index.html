@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Conversor de Monedas</title>
+</head>
+<body>
+    <div id="titulo">
+        <hr>
+        <h1>Conversor de Monedas Nacional</h1>
+        <hr>
+    </div>
+
+    <main>
+        <form id="conversor-container">
+            <label for="clp"> Pesos CLP</label>
+            <input type="number" id="clp" name="clp" placeholder="Ingrese el monto en CLP">
+
+            <h4>Moneda a convetir:</h4>
+            <select name="cambio-moneda" id="cambio-moneda">
+                <option value="dolar" id="dolar">Dólar</option>
+                <option value="euro" id="euro">Euro</option>
+            </select>
+
+            <input type="submit" name="submit-btn" id="submit-btn" value="Convertir">
+        </form>
+
+        <p id="resultado"></p>
+    </main>
+
+    <section id="grafico">
+        <canvas id="myChart"></canvas>
+    </section>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
